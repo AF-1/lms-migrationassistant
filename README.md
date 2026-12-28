@@ -1,6 +1,6 @@
 Migration Assistant
 ====
-![Min. LMS Version](https://raw.githubusercontent.com/AF-1/sobras/main/badges/MigrationAssistant/min-lms.svg)<br>
+<picture><img src="https://raw.githubusercontent.com/AF-1/sobras/main/badges/MigrationAssistant/min-lms.svg" alt="Min. LMS Version"></picture><br>
 
 <img src="MigrationAssistant/HTML/EN/plugins/MigrationAssistant/html/images/miga_icon_svg.png" align="right" width="70px">**Migration Assistant (MIGA)** creates a portable backup of your Lyrion Music Server (LMS) configuration and lets you selectively restore it on the same or a new installation. It's meant for anyone moving LMS to new hardware, a new OS or a fresh install, without having to manually reconfigure everything from scratch.<br clear="right">
 
